@@ -1,0 +1,13 @@
+Criterion,Selected_k,Is_Proposed,Paper_Expected
+PC_p1,2,True,2
+PC_p2,2,True,2
+PC_p3,2,True,N/A
+IC_p1,2,True,2
+IC_p2,2,True,2
+IC_p3,2,True,N/A
+AIC_1,2,False,N/A
+BIC_1,2,False,N/A
+AIC_2,15,False,N/A
+BIC_2,15,False,N/A
+AIC_3,2,False,N/A
+BIC_3,2,False,N/A
